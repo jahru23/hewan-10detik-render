@@ -1,0 +1,193 @@
+{
+  "title": "Hewan 10 Detik",
+  "fps": 30,
+  "duration": 54.78,
+  "chapters": [
+    {
+      "f": 1,
+      "title": "Aturan 10 Detik"
+    },
+    {
+      "f": 143,
+      "title": "Satpam Singa"
+    },
+    {
+      "f": 248,
+      "title": "Guru Burung Hantu"
+    },
+    {
+      "f": 379,
+      "title": "Adik Kucing"
+    },
+    {
+      "f": 487,
+      "title": "Giliranku!"
+    },
+    {
+      "f": 688,
+      "title": "Panik Jadi Siput"
+    },
+    {
+      "f": 1063,
+      "title": "Motor Ngebut!"
+    },
+    {
+      "f": 1232,
+      "title": "Pelajaran Kecil"
+    }
+  ],
+  "shots": [
+    {
+      "id": "S01",
+      "f0": 1,
+      "f1": 142,
+      "vo": "Di kota ini, kamu bisa berubah jadi hewan apa aja, tapi cuma 10 detik doang.",
+      "action": "Aerial crane down into town square with floating 10-second ring timer & paw icons.",
+      "cam": "Aerial crane down + roll"
+    },
+    {
+      "id": "S02",
+      "f0": 143,
+      "f1": 203,
+      "vo": "Satpam sekolahku berubah jadi singa.",
+      "action": "Satpam puffs into blocky golden lion with roaring burst at school gate.",
+      "cam": "Whip in + low hero push"
+    },
+    {
+      "id": "S03",
+      "f0": 204,
+      "f1": 247,
+      "vo": "Malingnya langsung kabur.",
+      "action": "Maling sprints wildly down sidewalk with dust puffs and speed lines.",
+      "cam": "Fast side tracking + shake"
+    },
+    {
+      "id": "S04",
+      "f0": 248,
+      "f1": 310,
+      "vo": "Guru matematikaku jadi burung hantu.",
+      "action": "Pak Guru poofs into wide-eyed owl perched on classroom lectern.",
+      "cam": "Whip in + zoom push"
+    },
+    {
+      "id": "S05",
+      "f0": 311,
+      "f1": 378,
+      "vo": "Dia bisa lihat siapa aja yang nyontek.",
+      "action": "Owl head spins 180 degrees with laser-sharp yellow '!' catching nervous student.",
+      "cam": "Dramatic snap zoom"
+    },
+    {
+      "id": "S06",
+      "f0": 379,
+      "f1": 486,
+      "vo": "Adikku jadi kucing. Kerjanya tidur di atas kulkas seharian.",
+      "action": "Orange cat curls asleep atop tall kitchen fridge with floating Zzz bubbles.",
+      "cam": "Gentle upward tilt"
+    },
+    {
+      "id": "S07",
+      "f0": 487,
+      "f1": 565,
+      "vo": "Hari ini giliranku. Aku udah siap banget.",
+      "action": "Narrator strikes heroic pose in town square as crowd gathers.",
+      "cam": "Rising hero push-in"
+    },
+    {
+      "id": "S08",
+      "f0": 566,
+      "f1": 687,
+      "vo": "Aku mau jadi naga, atau harimau, atau elang raksasa sekalian.",
+      "action": "Epic glowing 3D silhouettes of dragon, tiger, and giant eagle flash in sky behind him.",
+      "cam": "Dynamic wide sweep + FOV punch"
+    },
+    {
+      "id": "S09",
+      "f0": 688,
+      "f1": 800,
+      "vo": "Tapi pas waktunya tiba, aku panik. Otakku langsung kosong.",
+      "action": "Narrator freezes wide-eyed with swirling empty-mind icons and sweat drops.",
+      "cam": "Dutch tilt shaky close-up"
+    },
+    {
+      "id": "S10",
+      "f0": 801,
+      "f1": 873,
+      "vo": "Yang kepikiran cuma satu, siput.",
+      "action": "Tiny cute snail icon blinks inside glowing spotlight cloud.",
+      "cam": "Snap punch-in"
+    },
+    {
+      "id": "S11",
+      "f0": 874,
+      "f1": 947,
+      "vo": "Aku berubah jadi siput di tengah jalan pula!",
+      "action": "Huge poof cloud shrinks Narrator into tiny snail right in the middle of asphalt road.",
+      "cam": "Worm's-eye drop reveal"
+    },
+    {
+      "id": "S12",
+      "f0": 948,
+      "f1": 1062,
+      "vo": "Semua orang ketawa. 10 detik rasanya kayak 10 tahun.",
+      "action": "Crowd laughs waving arms around tiny snail as huge 10s countdown ticks agonizingly.",
+      "cam": "Wide low orbit"
+    },
+    {
+      "id": "S13",
+      "f0": 1063,
+      "f1": 1127,
+      "vo": "Tiba-tiba ada motor ngebut ke arahku.",
+      "action": "Chunky toy motorcycle zooms down road straight toward tiny snail with speed lines.",
+      "cam": "Urgent low push + shake"
+    },
+    {
+      "id": "S14",
+      "f0": 1128,
+      "f1": 1179,
+      "vo": "Hewan-hewan besar gak ada yang sempat nolong.",
+      "action": "Lion & owl look stunned unable to reach the road in time.",
+      "cam": "Whip reaction cut"
+    },
+    {
+      "id": "S15",
+      "f0": 1180,
+      "f1": 1231,
+      "vo": "Tapi motornya berhenti.",
+      "action": "Motorcycle screeches to a halt just inches before the tiny snail; golden light flares.",
+      "cam": "Dramatic stop + impact shake"
+    },
+    {
+      "id": "S16",
+      "f0": 1232,
+      "f1": 1346,
+      "vo": "Orangnya turun, terus mindahin aku ke pinggir jalan pelan-pelan banget.",
+      "action": "Rider dismounts gently, scoops snail softly, and sets it on cozy park grass edge.",
+      "cam": "Warm gentle close tracking"
+    },
+    {
+      "id": "S17",
+      "f0": 1347,
+      "f1": 1477,
+      "vo": "Ternyata jadi kecil itu ada gunanya juga. Orang jadi lebih hati-hati.",
+      "action": "Narrator shifts back on grass smiling warmly beside Rider; sparkles rise.",
+      "cam": "Warm sunlit push-in"
+    },
+    {
+      "id": "S18",
+      "f0": 1478,
+      "f1": 1538,
+      "vo": "Sejak hari itu, aku gak malu lagi.",
+      "action": "Narrator gives proud thumbs-up surrounded by cheering townspeople & mini snail.",
+      "cam": "Sunny hero tracking"
+    },
+    {
+      "id": "S19",
+      "f0": 1539,
+      "f1": 1643,
+      "vo": "Kalau kamu bisa jadi hewan apa aja, kamu mau jadi apa?",
+      "action": "Full cast & animals wave toward camera with confetti & giant '?' burst.",
+      "cam": "Wide pull-back & final hold"
+    }
+  ]
+}

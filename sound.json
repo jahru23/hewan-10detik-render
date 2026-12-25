@@ -1,0 +1,227 @@
+{
+  "fps": 30,
+  "duration": 54.78,
+  "vo": [
+    {
+      "file": "audio/narration.mp3",
+      "t": 0,
+      "pitch": 3
+    }
+  ],
+  "music": {
+    "file": "audio/music.mp3",
+    "t": 0,
+    "from": 0,
+    "gain_db": -17.9,
+    "duck_db": -5,
+    "fade_out": 1.7,
+    "loop": true,
+    "ride": [
+      [
+        0,
+        0
+      ],
+      [
+        34.8,
+        0
+      ],
+      [
+        35.4,
+        -9
+      ],
+      [
+        40.8,
+        -9
+      ],
+      [
+        41.4,
+        2
+      ],
+      [
+        52.8,
+        2
+      ],
+      [
+        54.78,
+        -30
+      ]
+    ]
+  },
+  "sfx": [
+    {
+      "f": 55,
+      "sound": "pop",
+      "args": {
+        "f0": 500
+      },
+      "peak_db": -22
+    },
+    {
+      "f": 143,
+      "sound": "whoosh",
+      "args": {
+        "seconds": 0.35
+      },
+      "peak_db": -21,
+      "align": "peak"
+    },
+    {
+      "f": 180,
+      "sound": "thud",
+      "peak_db": -20
+    },
+    {
+      "f": 218,
+      "sound": "whoosh",
+      "args": {
+        "seconds": 0.3
+      },
+      "peak_db": -20,
+      "align": "peak"
+    },
+    {
+      "f": 248,
+      "sound": "whoosh",
+      "args": {
+        "seconds": 0.35
+      },
+      "peak_db": -22,
+      "align": "peak"
+    },
+    {
+      "f": 278,
+      "sound": "pop",
+      "args": {
+        "f0": 620
+      },
+      "peak_db": -22
+    },
+    {
+      "f": 352,
+      "sound": "ding",
+      "args": {
+        "f0": 880
+      },
+      "peak_db": -22
+    },
+    {
+      "f": 379,
+      "sound": "whoosh",
+      "args": {
+        "seconds": 0.35
+      },
+      "peak_db": -22,
+      "align": "peak"
+    },
+    {
+      "f": 391,
+      "sound": "bloop",
+      "args": {
+        "f0": 420
+      },
+      "peak_db": -22
+    },
+    {
+      "f": 487,
+      "sound": "shimmer",
+      "args": {
+        "seconds": 0.8,
+        "root": 880.0
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 579,
+      "sound": "pop",
+      "args": {
+        "f0": 540
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 608,
+      "sound": "pop",
+      "args": {
+        "f0": 640
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 638,
+      "sound": "pop",
+      "args": {
+        "f0": 760
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 730,
+      "sound": "rattle",
+      "peak_db": -22
+    },
+    {
+      "f": 846,
+      "sound": "boing",
+      "args": {
+        "f0": 260
+      },
+      "peak_db": -20
+    },
+    {
+      "f": 874,
+      "sound": "bloop",
+      "args": {
+        "f0": 320
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 1063,
+      "sound": "whoosh",
+      "args": {
+        "seconds": 0.5
+      },
+      "peak_db": -19,
+      "align": "peak"
+    },
+    {
+      "f": 1205,
+      "sound": "thud",
+      "peak_db": -19
+    },
+    {
+      "f": 1232,
+      "sound": "shimmer",
+      "args": {
+        "seconds": 1.0,
+        "root": 1046.5
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 1347,
+      "sound": "ding",
+      "args": {
+        "f0": 660
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 1539,
+      "sound": "shimmer",
+      "args": {
+        "seconds": 0.9,
+        "root": 1174.6
+      },
+      "peak_db": -21
+    },
+    {
+      "f": 1615,
+      "sound": "ding",
+      "args": {
+        "f0": 523
+      },
+      "peak_db": -21
+    }
+  ]
+}
